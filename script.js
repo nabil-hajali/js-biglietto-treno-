@@ -28,19 +28,19 @@ const scontoOver = price - price * 40 / 100
 
 if(age < 18)
     {
-        scontoMinorenni.toFixed(2)
-        console.log(scontoMinorenni.toFixed(2));
+        
+        console.log(scontoMinorenni.toFixed(2)+'€');
         
     }
     else if (age > 65)
     {
-        scontoOver.toFixed(2)
-        console.log(scontoOver.toFixed(2));
+        
+        console.log(scontoOver.toFixed(2)+'€');
         
     }
     else{
-        price.toFixed(2)
-        console.log(price.toFixed(2));
+        
+        console.log(price.toFixed(2)+'€');
         
     }
 
